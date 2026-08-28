@@ -1,4 +1,13 @@
 # Learning-Python
+
+Repo to save code related to learning python and it's awesome-ness!!!
+
+## Useful Resources
+
+[Automate the boring stuff](https://automatetheboringstuff.com/)
+
+[Learn Python - by 'After Hours Programming'](https://afterhoursprogramming.com/tutorials/python)
+
 ## Chapter 1 - Python Basics
 ## Chapter 2 - If-Else and Flow Control
 ### oppositeday.py
@@ -23,3 +32,10 @@ These conditions are expressions that compare two values with the following comp
 ##### a colon
 ##### starting on the next line, an indented block of code (called the while clause or while block)
 #### A while statement looks similar to an if statement, but the difference is in how they behave. At the end of an if clause, the program execution continues after the if statement. But at the end of a while clause, the program execution jumps back to the start of the while statement. For an example, see while.vs.if.py
+
+# Learning SQL videos
+
+Youtube -  SQL Full Course for Beginners (30 Hours) – From Zero to Hero - Data with Baraa"
+Link: https://youtu.be/SSKVgrwhzus?si=NM0eF6Ms_khXFODj
+
+
